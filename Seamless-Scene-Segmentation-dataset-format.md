@@ -1,5 +1,5 @@
 This is our standardized dataset format for panoptic segmentation.
-Scripts to convert from specific datasets to the common format are located in the [scripts/data_preparation](../scripts/data_preparation/) folder.
+Scripts to convert from specific datasets to the common format are located in the [scripts/data_preparation](https://github.com/mapillary/seamseg/tree/master/scripts/data_preparation) folder.
 
 ### Folder structure
 ```
